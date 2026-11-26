@@ -21,7 +21,7 @@ const infoCards = [
 ]
 
 const highlights = [
-  { icon: FaBriefcase, value: '6mo', label: 'Professional Experience', color: 'from-blue-500 to-blue-700' },
+  { icon: FaBriefcase, value: '10mo', label: 'Professional Experience', color: 'from-blue-500 to-blue-700' },
   { icon: FaGraduationCap, value: '3.52', label: 'Current GPA', color: 'from-blue-500 to-blue-700' },
   { icon: FaTools, value: '10+', label: 'Technologies Used', color: 'from-blue-500 to-blue-700' },
 ]
@@ -53,21 +53,27 @@ export default function About() {
               <div className="space-y-4 text-slate-600 leading-relaxed text-[15px]">
                 <p>
                   I&apos;m a Software Engineering undergraduate from Kelaniya, Sri Lanka, working across
-                  the full stack with React, TypeScript, .NET, and Flutter. My six-month internship at{' '}
-                  <span className="text-blue-700 font-semibold">Blue Matrix (Pvt) Ltd</span> had me
-                  shipping features across three real client products - a library management system, a
-                  ticket booking platform, and a travel app.
+                  the full stack with React, Next.js, TypeScript, .NET, and Flutter. I started at{' '}
+                  <span className="text-blue-700 font-semibold">Blue Matrix (Pvt) Ltd</span> as a
+                  six-month intern shipping features across three real client products - a library
+                  management system, a ticket booking platform, and a travel app - then moved into an{' '}
+                  <span className="text-blue-700 font-semibold">Associate Software Engineer</span> role
+                  on the same travel platform, rebuilding it in Next.js and TypeScript.
                 </p>
                 <p>
-                  On the research side, I&apos;m working on{' '}
+                  Outside of work, I co-built{' '}
+                  <span className="text-blue-700 font-semibold">HostelHive</span>, an open-source hostel
+                  management system with RFID gate access, a React web dashboard, a Flutter mobile app,
+                  and a Go backend - where I owned the mobile app end to end. On the research side,
+                  I&apos;m also working on{' '}
                   <span className="text-blue-700 font-semibold">HippoCortex</span> as part of my
                   university research - an AI project exploring continual learning using the Mamba (SSM)
                   architecture with biologically inspired replay and null-space gradient projection.
                 </p>
                 <p>
-                  I&apos;m aiming to grow as an{' '}
-                  <span className="text-blue-700 font-semibold">Associate Software Engineer</span>, bringing
-                  solid technical skills and genuine curiosity to a collaborative engineering team.
+                  I&apos;m currently looking for my next{' '}
+                  <span className="text-blue-700 font-semibold">Associate Software Engineer</span> role,
+                  bringing solid technical skills and genuine curiosity to a collaborative engineering team.
                 </p>
               </div>
             </motion.div>

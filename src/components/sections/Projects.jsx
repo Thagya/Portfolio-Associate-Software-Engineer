@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import {
   SiPython, SiPytorch, SiReact, SiSpringboot, SiMysql, SiJsonwebtokens,
 } from 'react-icons/si'
-import { FaBrain, FaGithub, FaHotel } from 'react-icons/fa'
+import { FaBrain, FaGithub, FaHotel, FaExternalLinkAlt, FaBook } from 'react-icons/fa'
 import { MdScience } from 'react-icons/md'
 import SectionTitle from '../ui/SectionTitle'
 import { academicProjects } from '../../data/portfolioData'
@@ -100,12 +100,26 @@ export default function Projects() {
                         <p className="text-white/70 text-xs mt-0.5">{project.type}</p>
                       </div>
                     </div>
-                    {project.github && (
-                      <a href={project.github} target="_blank" rel="noopener noreferrer"
-                        className="w-8 h-8 rounded-lg bg-white/20 flex items-center justify-center text-white hover:bg-white/30 transition-colors">
-                        <FaGithub size={14} />
-                      </a>
-                    )}
+                    <div className="flex items-center gap-2 flex-shrink-0">
+                      {project.live && (
+                        <a href={project.live} target="_blank" rel="noopener noreferrer" title="Live Site"
+                          className="w-8 h-8 rounded-lg bg-white/20 flex items-center justify-center text-white hover:bg-white/30 transition-colors">
+                          <FaExternalLinkAlt size={12} />
+                        </a>
+                      )}
+                      {project.docs && (
+                        <a href={project.docs} target="_blank" rel="noopener noreferrer" title="Docs"
+                          className="w-8 h-8 rounded-lg bg-white/20 flex items-center justify-center text-white hover:bg-white/30 transition-colors">
+                          <FaBook size={13} />
+                        </a>
+                      )}
+                      {project.github && (
+                        <a href={project.github} target="_blank" rel="noopener noreferrer" title="GitHub"
+                          className="w-8 h-8 rounded-lg bg-white/20 flex items-center justify-center text-white hover:bg-white/30 transition-colors">
+                          <FaGithub size={14} />
+                        </a>
+                      )}
+                    </div>
                   </div>
                   <div className="relative z-10 flex items-center gap-3 mt-4">
                     <span className="text-white/60 text-xs font-mono">{project.period}</span>

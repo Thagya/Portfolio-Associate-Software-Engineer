@@ -78,7 +78,7 @@ export default function Experience() {
         <SectionTitle
           label="Experience"
           title="Where I've Worked"
-          subtitle="6 months of hands-on internship experience building production applications at Blue Matrix."
+          subtitle="Hands-on experience building production applications at Blue Matrix, from internship through my current role as an Associate Software Engineer."
         />
 
         <div className="relative">
@@ -116,7 +116,7 @@ export default function Experience() {
                         </div>
                       </div>
                       <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-blue-50 border border-blue-100 text-blue-700 self-start sm:self-center">
-                        Internship
+                        {job.employmentType}
                       </span>
                     </div>
                     <p className="text-slate-500 text-sm leading-relaxed mt-4 sm:pl-16">{job.description}</p>
@@ -128,7 +128,13 @@ export default function Experience() {
                   </motion.div>
 
                   <div>
-                    <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-4">
+                    <div
+                      className={
+                        job.projects.length > 1
+                          ? 'grid md:grid-cols-2 xl:grid-cols-3 gap-4'
+                          : 'grid grid-cols-1 gap-4 md:max-w-md'
+                      }
+                    >
                       {job.projects.map((project, i) => (
                         <ProjectCard key={project.id} project={project} index={i} />
                       ))}

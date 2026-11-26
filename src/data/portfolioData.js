@@ -8,7 +8,7 @@ export const personal = {
   github: 'https://github.com/Thagya',
   cv: '/files/Thagya_Kavindi_CV.pdf',
   summary:
-    'Full-stack developer who spent a six-month internship at Blue Matrix (Pvt) Ltd shipping features across three client products in library management, ticket booking, and travel. Works across the stack with React, TypeScript, .NET, and Flutter, with a research side in AI through HippoCortex, a continual learning project built on the Mamba (SSM) architecture.',
+    'Associate Software Engineer looking for my next opportunity, after a six-month internship and an Associate SE stint at Blue Matrix (Pvt) Ltd shipping features across client products in library management, ticket booking, and travel. Works across the stack with React, TypeScript, .NET, and Flutter, and contributes to HostelHive, an open-source hostel management system, with a research side in AI through HippoCortex, a continual learning project built on the Mamba (SSM) architecture.',
 }
 
 export const education = [
@@ -32,6 +32,7 @@ export const experience = [
     id: 1,
     company: 'Blue Matrix (Pvt) Ltd',
     role: 'Software Engineering Intern',
+    employmentType: 'Internship',
     location: 'Colombo 03',
     period: 'Jan 2026 – Jul 2026',
     description:
@@ -90,25 +91,26 @@ export const experience = [
     id: 2,
     company: 'Blue Matrix (Pvt) Ltd',
     role: 'Associate Software Engineer',
+    employmentType: 'Full-time',
     location: 'Colombo 03',
-    period: 'Sep 2026 – Nov 2026',
+    period: 'Sep 2026 – Dec 2026',
     description:
-      'Continued working on the Islander travel platform as an Associate Software Engineer, extending the web application and building on the mobile app work from the internship.',
-    techHighlights: ['React', 'TypeScript', '.NET', 'Flutter', 'REST APIs'],
+      'Continued working on the Islander travel platform as an Associate Software Engineer, extending the web application built during the internship.',
+    techHighlights: ['Next.js', 'TypeScript'],
     projects: [
       {
         id: 1,
-        name: 'Islander App',
+        name: 'Islander Web App',
         url: 'https://islander.bluematrix.lk/',
-        type: 'Travel Web & Mobile Application',
+        type: 'Travel Web Application',
         description:
-          'A travel platform that brings together all relevant travel details, destinations, places, and related information onto a single platform, spanning both web and mobile.',
+          'A travel platform that brings together all relevant travel details, destinations, places, and related information onto a single platform.',
         contributions: [
-          'Developed and extended features for the Islander web application at islander.bluematrix.lk.',
-          'Continued frontend and mobile work on the Islander app, building on UI screens and API integrations from the internship period.',
-          'Collaborated with the team to align web, mobile, and backend layers as the platform evolved.',
+          'Developed and extended features for the Islander web application at islander.bluematrix.lk using Next.js and TypeScript.',
+          'Continued frontend work on the web app, building on UI screens and API integrations from the internship period.',
+          'Collaborated with the team to align web and backend layers as the platform evolved.',
         ],
-        tech: ['React', 'TypeScript', '.NET', 'Flutter', 'REST APIs'],
+        tech: ['Next.js', 'TypeScript'],
         color: 'from-blue-600 to-blue-800',
         iconName: 'FaPlane',
       },
@@ -139,18 +141,20 @@ export const academicProjects = [
   {
     id: 2,
     name: 'HostelHive',
-    period: 'Dec 2024 – Feb 2025',
-    type: 'Full-Stack Application',
+    period: 'Aug 2026 – Nov 2026',
+    type: 'Open-Source Full-Stack Application',
     status: 'completed',
     github: 'https://github.com/Hostel-Hive',
+    live: 'https://hostelhive.tech/',
+    docs: 'https://hostelhive-docs.vercel.app/',
     description:
-      'A cross-platform hostel booking and management system with secure login, listings management, booking workflows, and a dedicated mobile application.',
+      'An open-source hostel management system built around RFID gate access, replacing the manual signing book with live student presence tracking, access requests, complaints, and announcements, across a web dashboard, mobile app, and RFID hardware.',
     contributions: [
-      'Developed the mobile app for HostelHive, building the booking flow, hostel listings UI, and user authentication screens.',
-      'Integrated the mobile app with backend REST APIs for real-time booking and listing updates.',
-      'Collaborated with the team on the overall cross-platform architecture spanning web and mobile.',
+      'Developed the mobile app (Flutter) for HostelHive, building student-facing screens for profile, presence, access requests, complaints, and announcements.',
+      'Integrated the mobile app with the Go backend REST APIs for real-time presence and request updates.',
+      'Collaborated with the team on the overall architecture spanning the React web dashboard, Flutter mobile app, Go backend, and RFID hardware.',
     ],
-    tech: ['React.js', 'React Native', 'Spring Boot', 'JWT', 'MySQL'],
+    tech: ['React.js', 'TypeScript', 'Flutter', 'Go', 'PostgreSQL', 'Firebase'],
     color: 'from-blue-600 to-blue-800',
     accent: '#4f46e5',
     iconName: 'FaHotel',
@@ -163,7 +167,7 @@ export const skills = [
     category: 'Frontend',
     iconName: 'FaPaintBrush',
     color: 'from-blue-500 to-blue-700',
-    items: ['React.js', 'TypeScript', 'JavaScript', 'Flutter', 'React Native', 'Redux', 'HTML', 'CSS', 'Tailwind CSS'],
+    items: ['React.js', 'Next.js', 'TypeScript', 'JavaScript', 'Flutter', 'React Native', 'Redux', 'HTML', 'CSS', 'Tailwind CSS'],
   },
   {
     category: 'Backend',
