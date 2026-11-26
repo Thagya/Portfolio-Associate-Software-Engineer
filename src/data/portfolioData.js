@@ -86,6 +86,34 @@ export const experience = [
       },
     ],
   },
+  {
+    id: 2,
+    company: 'Blue Matrix (Pvt) Ltd',
+    role: 'Associate Software Engineer',
+    location: 'Colombo 03',
+    period: 'Sep 2026 – Nov 2026',
+    description:
+      'Continued working on the Islander travel platform as an Associate Software Engineer, extending the web application and building on the mobile app work from the internship.',
+    techHighlights: ['React', 'TypeScript', '.NET', 'Flutter', 'REST APIs'],
+    projects: [
+      {
+        id: 1,
+        name: 'Islander App',
+        url: 'https://islander.bluematrix.lk/',
+        type: 'Travel Web & Mobile Application',
+        description:
+          'A travel platform that brings together all relevant travel details, destinations, places, and related information onto a single platform, spanning both web and mobile.',
+        contributions: [
+          'Developed and extended features for the Islander web application at islander.bluematrix.lk.',
+          'Continued frontend and mobile work on the Islander app, building on UI screens and API integrations from the internship period.',
+          'Collaborated with the team to align web, mobile, and backend layers as the platform evolved.',
+        ],
+        tech: ['React', 'TypeScript', '.NET', 'Flutter', 'REST APIs'],
+        color: 'from-blue-600 to-blue-800',
+        iconName: 'FaPlane',
+      },
+    ],
+  },
 ]
 
 export const academicProjects = [
@@ -110,21 +138,22 @@ export const academicProjects = [
   },
   {
     id: 2,
-    name: 'Fuel Management System',
+    name: 'HostelHive',
     period: 'Dec 2024 – Feb 2025',
     type: 'Full-Stack Application',
     status: 'completed',
-    github: 'https://github.com/Thagya',
+    github: 'https://github.com/Hostel-Hive',
     description:
-      'A cross-platform fuel tracking and quota management system with secure login, station dashboard, notifications, and a mobile application.',
+      'A cross-platform hostel booking and management system with secure login, listings management, booking workflows, and a dedicated mobile application.',
     contributions: [
-      'Collaborated on a cross-platform fuel tracking and quota management system with secure log-in, station dashboard, and notifications.',
-      'Developed a mobile app as part of the cross-platform solution.',
+      'Developed the mobile app for HostelHive, building the booking flow, hostel listings UI, and user authentication screens.',
+      'Integrated the mobile app with backend REST APIs for real-time booking and listing updates.',
+      'Collaborated with the team on the overall cross-platform architecture spanning web and mobile.',
     ],
     tech: ['React.js', 'React Native', 'Spring Boot', 'JWT', 'MySQL'],
     color: 'from-blue-600 to-blue-800',
     accent: '#4f46e5',
-    iconName: 'FaGasPump',
+    iconName: 'FaHotel',
     highlight: 'Full-Stack / Mobile',
   },
 ]

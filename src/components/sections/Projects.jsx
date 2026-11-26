@@ -2,12 +2,12 @@ import { motion } from 'framer-motion'
 import {
   SiPython, SiPytorch, SiReact, SiSpringboot, SiMysql, SiJsonwebtokens,
 } from 'react-icons/si'
-import { FaBrain, FaGithub, FaGasPump } from 'react-icons/fa'
+import { FaBrain, FaGithub, FaHotel } from 'react-icons/fa'
 import { MdScience } from 'react-icons/md'
 import SectionTitle from '../ui/SectionTitle'
 import { academicProjects } from '../../data/portfolioData'
 
-const projectIconMap = { FaBrain, FaGasPump }
+const projectIconMap = { FaBrain, FaHotel }
 
 const techIconMap = {
   Python: { icon: SiPython, color: '#3b82f6' },
