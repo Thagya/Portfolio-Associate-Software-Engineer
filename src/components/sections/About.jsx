@@ -21,7 +21,7 @@ const infoCards = [
 ]
 
 const highlights = [
-  { icon: FaBriefcase, value: '10mo', label: 'Professional Experience', color: 'from-blue-500 to-blue-700' },
+  { icon: FaBriefcase, value: '10mo+', label: 'Professional Experience', color: 'from-blue-500 to-blue-700' },
   { icon: FaGraduationCap, value: '3.52', label: 'Current GPA', color: 'from-blue-500 to-blue-700' },
   { icon: FaTools, value: '10+', label: 'Technologies Used', color: 'from-blue-500 to-blue-700' },
 ]
@@ -52,28 +52,31 @@ export default function About() {
               </h3>
               <div className="space-y-4 text-slate-600 leading-relaxed text-[15px]">
                 <p>
-                  I&apos;m a Software Engineering undergraduate from Kelaniya, Sri Lanka, working across
-                  the full stack with React, Next.js, TypeScript, .NET, and Flutter. I started at{' '}
+                  I&apos;m a full-stack software engineer from Dehiwala, Colombo, Sri Lanka, building web and
+                  mobile applications across the frontend, backend, and API layers. I started at{' '}
                   <span className="text-blue-700 font-semibold">Blue Matrix (Pvt) Ltd</span> as a
-                  six-month intern shipping features across three real client products - a library
-                  management system, a ticket booking platform, and a travel app - then moved into an{' '}
-                  <span className="text-blue-700 font-semibold">Associate Software Engineer</span> role
-                  on the same travel platform, rebuilding it in Next.js and TypeScript.
+                  six-month intern, owning the admin dashboards for two real client products - a
+                  library management system and a ticket booking platform - before being promoted
+                  into a full-time{' '}
+                  <span className="text-blue-700 font-semibold">Associate Software Engineer</span> role,
+                  where I now design the .NET backend and build the Flutter frontend for Islander, an
+                  all-in-one travel super-app for Sri Lanka.
                 </p>
                 <p>
                   Outside of work, I co-built{' '}
-                  <span className="text-blue-700 font-semibold">HostelHive</span>, an open-source hostel
-                  management system with RFID gate access, a React web dashboard, a Flutter mobile app,
-                  and a Go backend - where I owned the mobile app end to end. On the research side,
-                  I&apos;m also working on{' '}
-                  <span className="text-blue-700 font-semibold">HippoCortex</span> as part of my
-                  university research - an AI project exploring continual learning using the Mamba (SSM)
-                  architecture with biologically inspired replay and null-space gradient projection.
+                  <span className="text-blue-700 font-semibold">HostelHive</span>, an open-source
+                  automated hostel management system for University of Kelaniya hostels, where I owned
+                  the Flutter student app and its RFID scanner integration end to end. On the research
+                  side, I drive{' '}
+                  <span className="text-blue-700 font-semibold">HippoCortex</span>, a continual learning
+                  project in collaboration with WSO2 that pairs a Mamba (SSM) backbone with biologically
+                  inspired memory replay and null-space gradient projection to overcome catastrophic
+                  forgetting, validated through a reproducible benchmarking pipeline against published
+                  baselines.
                 </p>
                 <p>
-                  I&apos;m currently looking for my next{' '}
-                  <span className="text-blue-700 font-semibold">Associate Software Engineer</span> role,
-                  bringing solid technical skills and genuine curiosity to a collaborative engineering team.
+                  I combine strong engineering practice with a genuine research mindset, and I&apos;m
+                  always looking for the next hard problem to ship.
                 </p>
               </div>
             </motion.div>
